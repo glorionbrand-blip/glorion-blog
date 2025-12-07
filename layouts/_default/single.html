@@ -1,0 +1,7 @@
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  <p><small>{{ .Date.Format "2006-01-02" }} | Tags: {{ range $i, $t := .Params.tags }}{{ if $i }}, {{ end }}{{ $t }}{{ end }}</small></p>
+  <div>{{ .Content }}</div>
+</article>
+{{ end }}

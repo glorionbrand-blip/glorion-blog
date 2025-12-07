@@ -1,0 +1,6 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ if .Title }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
+<meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Title }}{{ end }}">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Cloudflare Web Analytics placeholder: add your token in Cloudflare dashboard and paste the script here if needed -->
